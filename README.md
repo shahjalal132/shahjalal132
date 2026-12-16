@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="./assets/images/banner.png?v=2" alt="Muhammad Shah Jalal — Full-Stack Developer & Technical Support Engineer" width="100%" />
+  <img src="./assets/images/banner.png?v=2" alt="Muhammad Shah Jalal — Technical Support Engineer, Support Engineering for AI SaaS" width="100%" />
 </p>
 
 <h1 align="center">Muhammad Shah Jalal</h1>
 
 <p align="center">
-  <strong>Full-Stack Developer & Technical Support Engineer · Laravel · WordPress/WooCommerce · React · AI Automation</strong>
+  <strong>Technical Support Engineer @ Strontium Corp | Support Engineering for AI SaaS — logs, APIs, ML testing, validated escalations</strong>
 </p>
 
 <p align="center">
-  I build dependable web applications, e-commerce systems, backend integrations, and AI-assisted workflows that turn complex requirements into maintainable products — and I keep them running for the people who use them, providing technical support and QA for AI SaaS products.
+  I sit between frontline support and Engineering for Artistly, CloneVoice, TalkingPhotos, VideoExpress, and Videosly. I reproduce issues, investigate with logs and internal ML APIs, test model/prompt/parameter variations on an internal ML Gateway, and escalate only validated issues with test results and a suggested solution.
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ## Professional Focus
 
-Software professional with **4+ years of experience** across full-stack development, technical support, and quality assurance — one continuous track record of building products and keeping them running for the people who use them. Within that time, **3+ years** building and customizing WordPress and WooCommerce solutions and **2+ years** developing Laravel applications, APIs, business systems, and integrations.
+Technical Support Engineer working as the technical layer between frontline support and Engineering, with **4+ years of experience** across full-stack development, technical support, and quality assurance — one continuous track record of building products and keeping them running for the people who use them. Within that time, **3+ years** building and customizing WordPress and WooCommerce solutions and **2+ years** developing Laravel applications, APIs, business systems, and integrations.
 
 Currently **Technical Support Engineer at Strontium Corp (Canada, remote)**, supporting five AI SaaS products (Artistly, CloneVoice, TalkingPhotos, VideoExpress, Videosly) end to end, with a sixth product, PodcastFlow (AI podcast creation, in beta testing), being added to the support scope — Help Scout ticket ownership, defect reproduction, testing failed jobs against internal ML backend APIs, triage and escalation into Jira and Slack, and production QA — in a 15+ member global team providing 24/7 support in English. Hands-on infrastructure depth: **VPS and Cloudflare DNS management, TCP/IP, routing, DNS architecture, SSL/TLS and PKI, firewall rules, proxy and custom mail server configuration**, and **SSO/MFA (Authentik)** — alongside **AI-assisted development and automation** with Codex, Claude, local LLMs, n8n, and modern agentic workflows, including evaluating and benchmarking ML models for an ML team.
 
