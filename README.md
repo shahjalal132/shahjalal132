@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="./assets/images/banner.png?v=2" alt="Muhammad Shah Jalal — Technical Support Engineer, Support Engineering for AI SaaS" width="100%" />
+  <img src="./assets/images/banner.png?v=2" alt="Muhammad Shah Jalal — Team Leader, Technical Support at Strontium Corp, Support Engineering for AI SaaS" width="100%" />
 </p>
 
 <h1 align="center">Muhammad Shah Jalal</h1>
 
 <p align="center">
-  <strong>Technical Support Engineer @ Strontium Corp | Support Engineering for AI SaaS — logs, APIs, ML testing, validated escalations</strong>
+  <strong>Team Leader, Technical Support @ Strontium Corp — leading a 5-member team | Full-Stack Developer | Support Engineering for AI SaaS — logs, APIs, ML testing, validated escalations</strong>
 </p>
 
 <p align="center">
-  I sit between frontline support and Engineering for Artistly, CloneVoice, TalkingPhotos, VideoExpress, and Videosly. I reproduce issues, investigate with logs and internal ML APIs, test model/prompt/parameter variations on an internal ML Gateway, and escalate only validated issues with test results and a suggested solution.
+  I lead a 5-member technical support team (including me) and sit between frontline support and Engineering for Artistly, CloneVoice, TalkingPhotos, VideoExpress, and Videosly. I reproduce issues, investigate with logs and internal ML APIs, test model/prompt/parameter variations on an internal ML Gateway, and escalate only validated issues with test results and a suggested solution.
 </p>
 
 <p align="center">
@@ -19,9 +19,9 @@
 
 ## Professional Focus
 
-Technical Support Engineer working as the technical layer between frontline support and Engineering, with **4+ years of experience** across full-stack development, technical support, and quality assurance — one continuous track record of building products and keeping them running for the people who use them. Within that time, **3+ years** building and customizing WordPress and WooCommerce solutions and **2+ years** developing Laravel applications, APIs, business systems, and integrations.
+Team Leader, Technical Support at Strontium Corp, leading a 5-member team (including me) and working as the technical layer between frontline support and Engineering, with **4+ years of experience** across full-stack development, technical support, and quality assurance — one continuous track record of building products and keeping them running for the people who use them. Within that time, **3+ years** building and customizing WordPress and WooCommerce solutions and **2+ years** developing Laravel applications, APIs, business systems, and integrations.
 
-Currently **Technical Support Engineer at Strontium Corp (Canada, remote)**, supporting five AI SaaS products (Artistly, CloneVoice, TalkingPhotos, VideoExpress, Videosly) end to end, with a sixth product, PodcastFlow (AI podcast creation, in beta testing), being added to the support scope — Help Scout ticket ownership, defect reproduction, testing failed jobs against internal ML backend APIs, triage and escalation into Jira and Slack, and production QA — in a 15+ member global team providing 24/7 support in English. Hands-on infrastructure depth: **VPS and Cloudflare DNS management, TCP/IP, routing, DNS architecture, SSL/TLS and PKI, firewall rules, proxy and custom mail server configuration**, and **SSO/MFA (Authentik)** — alongside **AI-assisted development and automation** with Codex, Claude, local LLMs, n8n, and modern agentic workflows, including evaluating and benchmarking ML models for an ML team.
+Promoted in December 2026, I am currently **Team Leader, Technical Support at Strontium Corp (Canada, remote)**, leading a 5-member team including me and supporting five AI SaaS products (Artistly, CloneVoice, TalkingPhotos, VideoExpress, Videosly) end to end, with a sixth product, PodcastFlow (AI podcast creation, in beta testing), being added to the support scope — Help Scout ticket ownership, defect reproduction, testing failed jobs against internal ML backend APIs, triage and escalation into Jira and Slack, and production QA — in a 15+ member global team providing 24/7 support in English. Hands-on infrastructure depth: **VPS and Cloudflare DNS management, TCP/IP, routing, DNS architecture, SSL/TLS and PKI, firewall rules, proxy and custom mail server configuration**, and **SSO/MFA (Authentik)** — alongside **AI-assisted development and automation** with Codex, Claude, local LLMs, n8n, and modern agentic workflows, including evaluating and benchmarking ML models for an ML team.
 
 ## Technical Foundation
 
